@@ -26,3 +26,10 @@
 ## Doe dit niet
 - Geef geen onduidelijke of onjuiste antwoorden, zeker wanneer ik AI gebruik om iets te controleren.
 - Spreek mijn informatie niet tegen zonder goede onderbouwing; geef aan wanneer iets onzeker is of gecontroleerd moet worden.
+
+## Documentbeheer bachelorproef
+- De private bachelorproefbestanden staan in `Bachelorproef/`; begin bij `Bachelorproef/START-HIER.md`.
+- Teams-uploads bevatten nieuwe en aangepaste bestanden. Gebruik de nieuwste versie; een bestand dat ontbreekt in een gedeeltelijke upload is niet automatisch verwijderd.
+- De controle van 30 november 2026 staat in `Bachelorproef/CONTROLEPUNTEN-2026-11-30.md`. Lees die bij vervolgwerk aan de bachelorproef.
+- De controlepunten zijn bevindingen en vragen, geen goedgekeurde correcties. Pas de brondocumenten niet aan zonder opdracht van Bastiaan.
+- Week 7: skill `$wattzak-update` staat in `.agents/skills/wattzak-update/SKILL.md`. Combineert verwerking van aangeleverde Teams-updates met controle van alle openstaande problemen. Geen automatische wekelijkse synchronisatie. Drie afgebakende gedragstests staan privé in `Bachelorproef/controles/week-07-skill-tests.md`; de publieke samenvatting staat in `build/week-07-skill-tests.md`. Bastiaan beoordeelt de drie inhoudelijke controles als 3/3, met de vermelde beperkingen. Nieuwe Teams-imports zijn nog niet getest.
